@@ -8,6 +8,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.10.3] - 2026-12-06
+
+### Security
+
+- 通常プレビューと Rich Diff に使う DOMPurify を 3.5.0 に更新。VSIX 作成に使う minimatch も 11.0.10 に更新 (#134, #135)。
+
+### Changed
+
+- VS Code 1.118.0 のサポートを維持し、Dependabot が VS Code API の型定義を対応範囲外へ更新しないように設定。
+
 ## [0.10.2] - 2026-11-05
 
 ### Changed
@@ -279,6 +289,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 - Sanitized all HTML output with DOMPurify to prevent XSS.
 
 [Unreleased]: https://github.com/santkoh/markdown-multi-tab-preview/compare/v0.10.2...HEAD
+[0.10.3]: https://github.com/santkoh/markdown-multi-tab-preview/compare/v0.10.2...v0.10.3
 [0.10.2]: https://github.com/santkoh/markdown-multi-tab-preview/compare/v0.10.1...v0.10.2
 [0.10.1]: https://github.com/santkoh/markdown-multi-tab-preview/compare/v0.10.0...v0.10.1
 [0.10.0]: https://github.com/santkoh/markdown-multi-tab-preview/compare/v0.9.0...v0.10.0

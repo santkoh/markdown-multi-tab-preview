@@ -2,7 +2,7 @@
   "name": "markdown-multi-tab-preview",
   "displayName": "Markdown Multi Tab Preview",
   "description": "Preview multiple Markdown files simultaneously with independent preview panels",
-  "version": "0.10.2",
+  "version": "0.10.3",
   "publisher": "santkoh",
   "engines": {
     "vscode": "^1.118.0"
@@ -165,23 +165,23 @@
   "pnpm": {
     "overrides": {
       "@azure/identity@>=4.0.0 <4.14.1": "^4.14.1",
-      "@vscode/vsce>minimatch": "^11.0.1",
+      "@vscode/vsce>minimatch": "^11.0.10",
       "mermaid>katex": "^0.18.2"
     }
   },
   "packageManager": "pnpm@10.29.3",
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^25.9.9",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^25.9.12",
     "@types/vscode": "~1.118.0",
-    "@vscode/vsce": "^4.0.0",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.2",
-    "ovsx": "^1.3.0",
+    "ovsx": "^1.4.0",
     "typescript": "^5.9.3"
   },
   "dependencies": {
     "@panzoom/panzoom": "^4.6.2",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "highlight.js": "^11.12.0",
     "marked": "^17.0.6",
     "mermaid": "^11.17.2"
