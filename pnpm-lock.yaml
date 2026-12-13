@@ -30,11 +30,11 @@ importers:
         version: 11.17.2
     devDependencies:
       '@playwright/test':
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       '@types/node':
-        specifier: ^25.9.12
-        version: 25.9.12
+        specifier: ^25.9.13
+        version: 25.9.13
       '@types/vscode':
         specifier: ~1.118.0
         version: 1.118.0
@@ -45,8 +45,8 @@ importers:
         specifier: ^0.28.2
         version: 0.28.2
       ovsx:
-        specifier: ^1.4.0
-        version: 1.4.0(@types/node@25.9.12)
+        specifier: ^1.5.0
+        version: 1.5.0(@types/node@25.9.13)
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -582,8 +582,8 @@ packages:
   '@panzoom/panzoom@4.6.2':
     resolution: {integrity: sha512-Zn3B5/hwa6eYIPRSKX0xf2clv8nviTX8AnAU5kU/EugiTDhG41ya2wlBqYrZJYCWQROr/5XkWObZhIkepi89qw==}
 
-  '@playwright/test@1.65.1':
-    resolution: {integrity: sha512-y+NCIRm2LvY4slUVWvGh1nujJ8RF/hEisIsq2mtUPgdQC4L701bq5hZGMhrpeXjACvwvO9tj5dJqhvM6TP9lbw==}
+  '@playwright/test@1.65.2':
+    resolution: {integrity: sha512-YCNiTHPXCL7V3SOXfjAW27WcmwhqtInvsSbz8by1nRKZ7n6/GGgZfXtEx2ALLs+yUpiMptPFCT9V4HskTVw8Tg==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -707,8 +707,8 @@ packages:
   '@types/geojson@7946.0.16':
     resolution: {integrity: sha512-6C8nqWur3j98U6+lXDfTUWIfgvZU+EumvpHKcYjujKH7woYyLj2sUmff0tRhrqM7BohUw7Pz3ZB1jj2gW9Fvmg==}
 
-  '@types/node@25.9.12':
-    resolution: {integrity: sha512-49uWGmIcvfuuEnFIm83Pn7MGcDvdY8UQ3v3DF4O0ouWbElWTaT/HudacSntQwFrnLAgiMoKtXEVV5dFC+DZ2cQ==}
+  '@types/node@25.9.13':
+    resolution: {integrity: sha512-vzPPlEs2Veumo9M6+khDmALe3ToEonwvctSNFye/nwEFS3KhUzyxCKfZkbZLnDi03qF4PfUiB81X7thgjAbntg==}
 
   '@types/trusted-types@2.0.7':
     resolution: {integrity: sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==}
@@ -1328,8 +1328,8 @@ packages:
     resolution: {integrity: sha512-++Zlftm0kVLPmzC06t6epuWmcRMDbI4z5P3NNX979WA/k23+NtSOynEGzsVfZwguKw2mi5umVgnBlJQMwRz4Pg==}
     engines: {node: '>=20'}
 
-  ovsx@1.4.0:
-    resolution: {integrity: sha512-QrbKEXh9EEaDfZ8kojxtsRkJTXXdhX4zH3gweANSbonDlMF69vDjLm0cYQFQOExlVAQ+0A0F5CATawTG/iN4iw==}
+  ovsx@1.5.0:
+    resolution: {integrity: sha512-ohEnUIrsZEGpbGs3yCIKo8ltMDOLZNy+P8SOV+g4IZzpBFojm1xA3X/TMnNb/sYULOLXFraYSTY2nflat0fgmQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -1349,13 +1349,13 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  playwright-core@1.65.1:
-    resolution: {integrity: sha512-hqPpz7blSMPxWVdoeE1yiBSzXsKiVOd2k+kjCvmUywD2GPO2Dd9HfcWnq9NN0GHbNZDFgZ9JfBFr+X5/BLo0qw==}
+  playwright-core@1.65.2:
+    resolution: {integrity: sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==}
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.65.1:
-    resolution: {integrity: sha512-vJ1FuoOrNwOKHUIVEvSt3jT1L+wjjDpwhwIstKtfvTh8XIG4FG4bIFuvNdMxi81LGfAhUgUZleVFaOLY4RIUUw==}
+  playwright@1.65.2:
+    resolution: {integrity: sha512-Bfg9lfUnqknFzjWrvz2GMckl656TWYwDHiR+T8MQK1V+Sp1D+ODuxpcsnMQ31BYH+LBiKs6kXRMInesqO8F41w==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -1722,128 +1722,128 @@ snapshots:
 
   '@inquirer/ansi@1.0.2': {}
 
-  '@inquirer/checkbox@4.3.2(@types/node@25.9.12)':
+  '@inquirer/checkbox@4.3.2(@types/node@25.9.13)':
     dependencies:
       '@inquirer/ansi': 1.0.2
-      '@inquirer/core': 10.3.2(@types/node@25.9.12)
+      '@inquirer/core': 10.3.2(@types/node@25.9.13)
       '@inquirer/figures': 1.0.15
-      '@inquirer/type': 3.0.10(@types/node@25.9.12)
+      '@inquirer/type': 3.0.10(@types/node@25.9.13)
       yoctocolors-cjs: 2.1.3
     optionalDependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
 
-  '@inquirer/confirm@5.1.21(@types/node@25.9.12)':
+  '@inquirer/confirm@5.1.21(@types/node@25.9.13)':
     dependencies:
-      '@inquirer/core': 10.3.2(@types/node@25.9.12)
-      '@inquirer/type': 3.0.10(@types/node@25.9.12)
+      '@inquirer/core': 10.3.2(@types/node@25.9.13)
+      '@inquirer/type': 3.0.10(@types/node@25.9.13)
     optionalDependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
 
-  '@inquirer/core@10.3.2(@types/node@25.9.12)':
+  '@inquirer/core@10.3.2(@types/node@25.9.13)':
     dependencies:
       '@inquirer/ansi': 1.0.2
       '@inquirer/figures': 1.0.15
-      '@inquirer/type': 3.0.10(@types/node@25.9.12)
+      '@inquirer/type': 3.0.10(@types/node@25.9.13)
       cli-width: 4.1.0
       mute-stream: 2.0.0
       signal-exit: 4.1.0
       wrap-ansi: 6.2.0
       yoctocolors-cjs: 2.1.3
     optionalDependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
 
-  '@inquirer/editor@4.2.23(@types/node@25.9.12)':
+  '@inquirer/editor@4.2.23(@types/node@25.9.13)':
     dependencies:
-      '@inquirer/core': 10.3.2(@types/node@25.9.12)
-      '@inquirer/external-editor': 1.0.3(@types/node@25.9.12)
-      '@inquirer/type': 3.0.10(@types/node@25.9.12)
+      '@inquirer/core': 10.3.2(@types/node@25.9.13)
+      '@inquirer/external-editor': 1.0.3(@types/node@25.9.13)
+      '@inquirer/type': 3.0.10(@types/node@25.9.13)
     optionalDependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
 
-  '@inquirer/expand@4.0.23(@types/node@25.9.12)':
+  '@inquirer/expand@4.0.23(@types/node@25.9.13)':
     dependencies:
-      '@inquirer/core': 10.3.2(@types/node@25.9.12)
-      '@inquirer/type': 3.0.10(@types/node@25.9.12)
+      '@inquirer/core': 10.3.2(@types/node@25.9.13)
+      '@inquirer/type': 3.0.10(@types/node@25.9.13)
       yoctocolors-cjs: 2.1.3
     optionalDependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
 
-  '@inquirer/external-editor@1.0.3(@types/node@25.9.12)':
+  '@inquirer/external-editor@1.0.3(@types/node@25.9.13)':
     dependencies:
       chardet: 2.2.0
       iconv-lite: 0.7.3
     optionalDependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
 
   '@inquirer/figures@1.0.15': {}
 
-  '@inquirer/input@4.3.1(@types/node@25.9.12)':
+  '@inquirer/input@4.3.1(@types/node@25.9.13)':
     dependencies:
-      '@inquirer/core': 10.3.2(@types/node@25.9.12)
-      '@inquirer/type': 3.0.10(@types/node@25.9.12)
+      '@inquirer/core': 10.3.2(@types/node@25.9.13)
+      '@inquirer/type': 3.0.10(@types/node@25.9.13)
     optionalDependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
 
-  '@inquirer/number@3.0.23(@types/node@25.9.12)':
+  '@inquirer/number@3.0.23(@types/node@25.9.13)':
     dependencies:
-      '@inquirer/core': 10.3.2(@types/node@25.9.12)
-      '@inquirer/type': 3.0.10(@types/node@25.9.12)
+      '@inquirer/core': 10.3.2(@types/node@25.9.13)
+      '@inquirer/type': 3.0.10(@types/node@25.9.13)
     optionalDependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
 
-  '@inquirer/password@4.0.23(@types/node@25.9.12)':
-    dependencies:
-      '@inquirer/ansi': 1.0.2
-      '@inquirer/core': 10.3.2(@types/node@25.9.12)
-      '@inquirer/type': 3.0.10(@types/node@25.9.12)
-    optionalDependencies:
-      '@types/node': 25.9.12
-
-  '@inquirer/prompts@7.10.1(@types/node@25.9.12)':
-    dependencies:
-      '@inquirer/checkbox': 4.3.2(@types/node@25.9.12)
-      '@inquirer/confirm': 5.1.21(@types/node@25.9.12)
-      '@inquirer/editor': 4.2.23(@types/node@25.9.12)
-      '@inquirer/expand': 4.0.23(@types/node@25.9.12)
-      '@inquirer/input': 4.3.1(@types/node@25.9.12)
-      '@inquirer/number': 3.0.23(@types/node@25.9.12)
-      '@inquirer/password': 4.0.23(@types/node@25.9.12)
-      '@inquirer/rawlist': 4.1.11(@types/node@25.9.12)
-      '@inquirer/search': 3.2.2(@types/node@25.9.12)
-      '@inquirer/select': 4.4.2(@types/node@25.9.12)
-    optionalDependencies:
-      '@types/node': 25.9.12
-
-  '@inquirer/rawlist@4.1.11(@types/node@25.9.12)':
-    dependencies:
-      '@inquirer/core': 10.3.2(@types/node@25.9.12)
-      '@inquirer/type': 3.0.10(@types/node@25.9.12)
-      yoctocolors-cjs: 2.1.3
-    optionalDependencies:
-      '@types/node': 25.9.12
-
-  '@inquirer/search@3.2.2(@types/node@25.9.12)':
-    dependencies:
-      '@inquirer/core': 10.3.2(@types/node@25.9.12)
-      '@inquirer/figures': 1.0.15
-      '@inquirer/type': 3.0.10(@types/node@25.9.12)
-      yoctocolors-cjs: 2.1.3
-    optionalDependencies:
-      '@types/node': 25.9.12
-
-  '@inquirer/select@4.4.2(@types/node@25.9.12)':
+  '@inquirer/password@4.0.23(@types/node@25.9.13)':
     dependencies:
       '@inquirer/ansi': 1.0.2
-      '@inquirer/core': 10.3.2(@types/node@25.9.12)
-      '@inquirer/figures': 1.0.15
-      '@inquirer/type': 3.0.10(@types/node@25.9.12)
+      '@inquirer/core': 10.3.2(@types/node@25.9.13)
+      '@inquirer/type': 3.0.10(@types/node@25.9.13)
+    optionalDependencies:
+      '@types/node': 25.9.13
+
+  '@inquirer/prompts@7.10.1(@types/node@25.9.13)':
+    dependencies:
+      '@inquirer/checkbox': 4.3.2(@types/node@25.9.13)
+      '@inquirer/confirm': 5.1.21(@types/node@25.9.13)
+      '@inquirer/editor': 4.2.23(@types/node@25.9.13)
+      '@inquirer/expand': 4.0.23(@types/node@25.9.13)
+      '@inquirer/input': 4.3.1(@types/node@25.9.13)
+      '@inquirer/number': 3.0.23(@types/node@25.9.13)
+      '@inquirer/password': 4.0.23(@types/node@25.9.13)
+      '@inquirer/rawlist': 4.1.11(@types/node@25.9.13)
+      '@inquirer/search': 3.2.2(@types/node@25.9.13)
+      '@inquirer/select': 4.4.2(@types/node@25.9.13)
+    optionalDependencies:
+      '@types/node': 25.9.13
+
+  '@inquirer/rawlist@4.1.11(@types/node@25.9.13)':
+    dependencies:
+      '@inquirer/core': 10.3.2(@types/node@25.9.13)
+      '@inquirer/type': 3.0.10(@types/node@25.9.13)
       yoctocolors-cjs: 2.1.3
     optionalDependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
 
-  '@inquirer/type@3.0.10(@types/node@25.9.12)':
+  '@inquirer/search@3.2.2(@types/node@25.9.13)':
+    dependencies:
+      '@inquirer/core': 10.3.2(@types/node@25.9.13)
+      '@inquirer/figures': 1.0.15
+      '@inquirer/type': 3.0.10(@types/node@25.9.13)
+      yoctocolors-cjs: 2.1.3
     optionalDependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
+
+  '@inquirer/select@4.4.2(@types/node@25.9.13)':
+    dependencies:
+      '@inquirer/ansi': 1.0.2
+      '@inquirer/core': 10.3.2(@types/node@25.9.13)
+      '@inquirer/figures': 1.0.15
+      '@inquirer/type': 3.0.10(@types/node@25.9.13)
+      yoctocolors-cjs: 2.1.3
+    optionalDependencies:
+      '@types/node': 25.9.13
+
+  '@inquirer/type@3.0.10(@types/node@25.9.13)':
+    optionalDependencies:
+      '@types/node': 25.9.13
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
@@ -1959,9 +1959,9 @@ snapshots:
 
   '@panzoom/panzoom@4.6.2': {}
 
-  '@playwright/test@1.65.1':
+  '@playwright/test@1.65.2':
     dependencies:
-      playwright: 1.65.1
+      playwright: 1.65.2
 
   '@secretlint/core@10.2.2':
     dependencies:
@@ -2106,7 +2106,7 @@ snapshots:
 
   '@types/geojson@7946.0.16': {}
 
-  '@types/node@25.9.12':
+  '@types/node@25.9.13':
     dependencies:
       undici-types: 7.24.6
 
@@ -2271,9 +2271,9 @@ snapshots:
     dependencies:
       layout-base: 2.0.1
 
-  cross-keychain@1.1.0(@types/node@25.9.12):
+  cross-keychain@1.1.0(@types/node@25.9.13):
     dependencies:
-      '@inquirer/prompts': 7.10.1(@types/node@25.9.12)
+      '@inquirer/prompts': 7.10.1(@types/node@25.9.13)
       meow: 14.1.0
     optionalDependencies:
       '@napi-rs/keyring': 1.3.0
@@ -2780,13 +2780,13 @@ snapshots:
       powershell-utils: 0.2.1
       wsl-utils: 1.0.1
 
-  ovsx@1.4.0(@types/node@25.9.12):
+  ovsx@1.5.0(@types/node@25.9.13):
     dependencies:
-      '@inquirer/prompts': 7.10.1(@types/node@25.9.12)
+      '@inquirer/prompts': 7.10.1(@types/node@25.9.13)
       '@vscode/vsce': 4.1.1
       ci-info: 4.5.0
       commander: 14.0.3
-      cross-keychain: 1.1.0(@types/node@25.9.12)
+      cross-keychain: 1.1.0(@types/node@25.9.13)
       semver: 7.8.6
       yauzl-promise: 4.0.0
     transitivePeerDependencies:
@@ -2805,11 +2805,11 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  playwright-core@1.65.1: {}
+  playwright-core@1.65.2: {}
 
-  playwright@1.65.1:
+  playwright@1.65.2:
     dependencies:
-      playwright-core: 1.65.1
+      playwright-core: 1.65.2
 
   points-on-curve@0.2.0: {}
 
